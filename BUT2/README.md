@@ -1,1 +1,3 @@
-# Python-Universitaire
+# Jupyter Universitaire
+
+à rédiger (W.I.P)
